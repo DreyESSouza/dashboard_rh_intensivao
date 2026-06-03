@@ -12,7 +12,7 @@ Fornecer uma visão estratégica dos principais indicadores de RH, permitindo ac
 
 ### Dashboard Principal
 
-![Dashboard RH](./Imagens/dashboard-principal.png)
+![Dashboard RH](./Imagens_do_Projeto/Dashboard.png)
 
 ---
 
@@ -42,7 +42,7 @@ Fornecer uma visão estratégica dos principais indicadores de RH, permitindo ac
 
 Permite analisar os indicadores em períodos específicos.
 
-![Filtro](./Imagens do Projeto/filtro-ano.png)
+![Filtro](./Imagens_do_Projeto/Filtro.png)
 
 ---
 
@@ -54,7 +54,7 @@ Ao passar o mouse sobre determinados elementos do dashboard, são exibidas infor
 - Folha Salarial
 - Horas Extras por Cargo
 
-![Tooltip](./Imagens/tooltip.png)
+![Tooltip](./Imagens_do_Projeto/Tooltip.png)
 
 ---
 
