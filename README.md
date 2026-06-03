@@ -42,7 +42,7 @@ Fornecer uma visão estratégica dos principais indicadores de RH, permitindo ac
 
 Permite analisar os indicadores em períodos específicos.
 
-![Filtro](./Imagens/filtro-ano.png)
+![Filtro](./Imagens do Projeto/filtro-ano.png)
 
 ---
 
